@@ -1,0 +1,16 @@
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\bin\Debug\net8.0-windows\MiniAntivirüs.exe
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\bin\Debug\net8.0-windows\MiniAntivirüs.deps.json
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\bin\Debug\net8.0-windows\MiniAntivirüs.runtimeconfig.json
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\bin\Debug\net8.0-windows\MiniAntivirüs.dll
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\bin\Debug\net8.0-windows\MiniAntivirüs.pdb
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirus.MainForm.resources
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.csproj.GenerateResource.cache
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.AssemblyInfoInputs.cache
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.AssemblyInfo.cs
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.csproj.CoreCompileInputs.cache
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.dll
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\refint\MiniAntivirüs.dll
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.pdb
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\MiniAntivirüs.genruntimeconfig.cache
+C:\Users\oguzh\source\repos\MiniAntivirüs\MiniAntivirüs\obj\Debug\net8.0-windows\ref\MiniAntivirüs.dll
